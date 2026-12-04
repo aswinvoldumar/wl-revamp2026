@@ -2307,3 +2307,242 @@ label {
     grid-template-columns: 1fr;
   }
 }
+
+/* City landscaping service pages */
+.cs_city_page {
+  background: var(--paper);
+}
+
+.cs_city_intro {
+  margin-bottom: 36px;
+}
+
+.cs_city_intro h2,
+.cs_city_block h3 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.15;
+}
+
+.cs_city_intro p,
+.cs_city_block p,
+.cs_city_list li,
+.cs_city_faq_item p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: rgba(20, 36, 28, 0.88);
+}
+
+.cs_city_intro .cs_btn {
+  margin-top: 8px;
+}
+
+.cs_city_block {
+  margin-bottom: 34px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cs_city_block:last-of-type {
+  border-bottom: none;
+}
+
+.cs_city_list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cs_city_list li {
+  position: relative;
+  padding: 8px 0 8px 28px;
+}
+
+.cs_city_list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 16px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--forest);
+}
+
+.cs_city_faq {
+  display: grid;
+  gap: 12px;
+}
+
+.cs_city_faq_item {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.cs_city_faq_item summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 17px;
+  list-style: none;
+}
+
+.cs_city_faq_item summary::-webkit-details-marker {
+  display: none;
+}
+
+.cs_city_faq_item summary::after {
+  content: "+";
+  float: right;
+  color: var(--forest);
+  font-weight: 500;
+}
+
+.cs_city_faq_item[open] summary::after {
+  content: "–";
+}
+
+.cs_city_faq_item p {
+  margin: 12px 0 0;
+}
+
+.cs_city_faq_item a {
+  color: var(--forest);
+  text-decoration: underline;
+}
+
+.cs_city_chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cs_city_chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  color: var(--forest-deep);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.cs_city_chip:hover {
+  background: var(--forest);
+  color: var(--paper);
+  border-color: var(--forest);
+}
+
+.cs_city_quote {
+  margin: 0 0 18px;
+  padding: 22px 24px;
+  background: var(--cream);
+  border-left: 4px solid var(--forest);
+  border-radius: 0 14px 14px 0;
+}
+
+.cs_city_quote p {
+  margin: 0 0 10px;
+  font-style: italic;
+}
+
+.cs_city_quote cite {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--forest-deep);
+}
+
+.cs_city_cta {
+  margin-top: 12px;
+  padding: 32px 28px;
+  background: var(--cream);
+  border-radius: 18px;
+}
+
+.cs_city_cta h3 {
+  margin: 0 0 10px;
+  font-size: clamp(26px, 3vw, 36px);
+}
+
+.cs_city_cta a[href^="tel"] {
+  color: var(--forest);
+  font-weight: 700;
+}
+
+.cs_city_sidebar {
+  display: grid;
+  gap: 18px;
+  position: sticky;
+  top: 110px;
+}
+
+.cs_city_side_card {
+  padding: 24px 22px;
+  background: var(--cream);
+  border-radius: 16px;
+}
+
+.cs_city_side_card h4 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.cs_city_side_card p {
+  margin: 0 0 16px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.cs_city_phone {
+  display: block;
+  margin-top: 14px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--forest-deep);
+  text-decoration: none;
+}
+
+.cs_city_side_links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cs_city_side_links li + li {
+  margin-top: 8px;
+}
+
+.cs_city_side_links a {
+  color: var(--forest-deep);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cs_city_side_links a:hover {
+  color: var(--forest);
+  text-decoration: underline;
+}
+
+.cs_city_side_trust {
+  text-align: center;
+}
+
+.cs_city_side_trust p {
+  margin-bottom: 6px;
+}
+
+.cs_city_page + .cs_page_heading .cs_page_title,
+.cs_page_heading .cs_page_title.cs_city_title {
+  max-width: 22ch;
+}
+
+@media (max-width: 991px) {
+  .cs_city_sidebar {
+    position: static;
+  }
+}
